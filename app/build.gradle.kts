@@ -9,7 +9,7 @@ android {
     compileSdk = 36
 
     defaultConfig {
-        applicationId = "com.sumitburad.expensetracker"
+        applicationId = "com.subhashburad.expensetracker"
         minSdk = 26
         targetSdk = 36
         versionCode = 1
